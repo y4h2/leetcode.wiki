@@ -9,6 +9,11 @@
 875. Koko Eating Bananas
 这题珂珂吃香蕉的速度就是自变量 x，吃完所有香蕉所需的时间就是单调函数 f(x)，target 就是吃香蕉的时间限制 H。
 
+2226. Maximum Candies Allocated to K Children
+每个人能分到的糖果是x, 按x能分配给多少人是单调函数f(x), target就是最少需要分给k个人。（f(x) >= k）
+
+1802. Maximum Value at a Given Index in a Bounded Array
+x: nums[index]能取的最大值， f(x)以nums[index]为最大值，sum(nums)能取的最小值， target： maxSum
 
 浮点数二分法
 
