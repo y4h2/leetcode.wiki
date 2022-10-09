@@ -15,6 +15,16 @@
 1802. Maximum Value at a Given Index in a Bounded Array
 x: nums[index]能取的最大值， f(x)以nums[index]为最大值，sum(nums)能取的最小值， target： maxSum
 
+
+1539. Kth Missing Positive Number
+
+1482. Minimum Number of Days to Make m Bouquets
+x: day, f(x)第mid天，能做多少bouquet, target: m
+
+
+1283. Find the Smallest Divisor Given a Threshold
+
+
 浮点数二分法
 
 模板
