@@ -24,6 +24,12 @@ x: day, f(x)第mid天，能做多少bouquet, target: m
 
 1283. Find the Smallest Divisor Given a Threshold
 
+1231. Divide Chocolate
+x: sweetness, f(x)能分多少块比x大的，target: k+1
+
+1011. Capacity To Ship Packages Within D Days
+x: capacity, f(x)基于x要装多少天， target: D
+
 
 浮点数二分法
 
