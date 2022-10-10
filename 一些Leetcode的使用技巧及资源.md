@@ -2,6 +2,7 @@
 
 
 Resource:
+- [labuladong](https://labuladong.github.io/algo/)
 - [残酷刷题群群主的题解](https://github.com/wisdompeak/LeetCode) 
   - [youtube channel](https://www.youtube.com/user/wisdompeak)
 - [灵茶山艾府]()
