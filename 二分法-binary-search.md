@@ -34,6 +34,8 @@ x: capacity, f(x)基于x要装多少天， target: D
 - [410. Split Array Largest Sum]()
 x: max sum of all subarray, f(x)基于x 需要生成多少个subarray, target: k
 
+- [400. Nth Digit]()
+
 浮点数二分法
 
 模板
