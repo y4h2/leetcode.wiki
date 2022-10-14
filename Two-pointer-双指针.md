@@ -33,7 +33,7 @@ sliding windows
         for j in range(n):
             # add nums[j]
             
-            while condition:
+            while i < j and condition:
                 # result here, when condition
                 
                 i += 1
