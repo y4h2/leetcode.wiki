@@ -23,7 +23,6 @@ sliding windows
 - [1004. Max Consecutive Ones III]()
 
 
-
 模板
 ```py
     def find(nums: List[int]):
@@ -43,3 +42,10 @@ sliding windows
             
         return result
 ```
+
+
+前面的双指针都是基于移动指针j累加和变大，移动指针i加和变小的情况下，但是当不满足该条件时，就需要额外的处理
+- [862. Shortest Subarray with Sum at Least K]()
+在队列中去掉破坏递增性的值
+
+
