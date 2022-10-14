@@ -9,7 +9,37 @@
 sliding windows
 - 保证不漏解
 
+- [904. Fruit Into Baskets]()
+
 
 
 - [1248. Count Number of Nice Subarrays]()
+- [930. Binary Subarrays With Sum]()
+- [992. Subarrays with K Different Integers]()
 包含at most k的subarray的个数
+
+- [209. Minimum Size Subarray Sum]()
+
+- [1004. Max Consecutive Ones III]()
+
+
+
+模板
+```py
+    def find(nums: List[int]):
+        n = len(nums)
+        i = -1
+        result = 0
+        for j in range(n):
+            # add nums[j]
+            
+            while condition:
+                # result here, when condition
+                
+                i += 1
+                result = max(result, j - i)
+                
+            # result outside, when reverse condition
+            
+        return result
+```
