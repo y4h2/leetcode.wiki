@@ -53,3 +53,9 @@ sliding windows
 较难的双指针通常会和其他数据结构结合
 
 
+
+
+双指针通常会和贪心结合（因为双指针通常只遍历一遍，所以要去掉枚举的情况）
+- [1989. Maximum Number of People That Can Be Caught in Tag]()
+
+
