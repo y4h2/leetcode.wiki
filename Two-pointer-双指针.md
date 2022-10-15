@@ -59,3 +59,29 @@ sliding windows
 - [1989. Maximum Number of People That Can Be Caught in Tag]()
 
 
+从其他问题转换成双指针
+- [2354. Number of Excellent Pairs]()
+
+```
+Given a sorted list of numbers and a target Z, return the number of pairs according to following definition: (X,Y) where X+Y >= Z
+
+Example 1:
+
+Input: arr = [1, 3, 7, 9, 10, 11], Z = 7
+Output: 14
+```
+
+```py
+result = 0
+i, j = 0, n-1
+while i < j:
+    if nums[i] + nums[j] >= k:
+        result += j - i
+        j -= 1
+    else:
+        i += 1
+return result
+```
+
+
+
