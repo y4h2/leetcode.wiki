@@ -49,6 +49,28 @@ sliding windows
 在队列中去掉破坏递增性的值
 
 
+固定size的window
+- [1052. Grumpy Bookstore Owner]()
+
+模板
+```py
+result = 0
+sumVal = 0
+for j in range(n):
+    if j satisfy condition:
+        sumVal += customers[j]
+    
+    # (i, j]
+    i = j - windowSize
+    if i >= 0 and i satisfy condition:
+        sumVal -= customers[i]
+        
+    result = max(result, sumVal)
+return result
+```
+
+
+
 
 较难的双指针通常会和其他数据结构结合
 
