@@ -12,6 +12,10 @@
 
 
 
+next greater/ smaller和subarray结合
+- [2104. Sum of Subarray Ranges]()
+
+
 
 
 
