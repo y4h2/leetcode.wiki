@@ -1,0 +1,28 @@
+
+区间型：
+需要满足的基本条件： 互斥且连续
+{XXXXXXXX} [j XXX i]
+
+- [1335. Minimum Difficulty of a Job Schedule]()
+`dp[i][k] = dp[j-1][k-1] + max(j:i)`
+- [813. Largest Sum of Averages]()
+
+模板
+- 三层循环，注意i和K之间的大小约束
+- 边界条件：dp[i][-1]都属于非法情况，min则取-math.inf, max则取math.inf, dp[-1][-1]取0
+```py
+
+n = len(nums)
+dp = defaultdict(int)
+for i in range(n):
+    dp[(i,-1)] = -math.inf
+        
+        
+for i in range(n):
+    for j in range(i+1):
+        for k in range(min(i+1, K)): # K从1开始数， i从0开始数
+            dp[(i,k)] = max(dp[(i,k)], dp[(j-1,k-1)] + (do something here)
+
+return dp[(n-1, k-1)]
+
+```
