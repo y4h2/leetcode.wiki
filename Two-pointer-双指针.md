@@ -106,4 +106,19 @@ return result
 ```
 
 
+计算连续元素个数
+```py
+def count(self, s: str) -> str:
+    result = ""
+    n = len(s)
+    i = 0
+
+    for j in range(n+1):
+        if j == n or s[j] != s[i]:
+            length = j - i
+            result += str(length) + s[i]
+            i = j
+
+    return result
+```
 
