@@ -7,4 +7,29 @@
 
 
 题目：
-732. My Calendar III
+- [732. My Calendar III]()
+- [1854. Maximum Population Year]()
+
+模板
+```py
+from sortedcontainers import SortedDict
+
+class Solution:
+    def maximumPopulation(self, logs: List[List[int]]) -> int:
+        maxCount = 0
+        result = 0
+        sortedDict = SortedDict()
+        
+        for start, end in logs:
+            sortedDict[start] = sortedDict.get(start, 0) + 1
+            sortedDict[end] = sortedDict.get(end, 0) - 1
+            
+        curCount = 0
+        for year, count in sortedDict.items():
+            curCount += count
+            if curCount > maxCount:
+                maxCount = curCount
+                result = year 
+            
+        return result
+```
