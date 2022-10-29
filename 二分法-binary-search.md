@@ -1,7 +1,30 @@
 
-
-
 # 二分法的一般应用
+bisect.bisect_left: 第一个大于等于的元素的index，包含当前元素， bisect.bisect_left([1,2,3,3,4], 3) => 2, bisect.bisect_left([1,2,3,3,4], 2.5) => 2
+bisect.bisect_right: 第一个大于的元素的index, 不包含当前元素， bisect.bisect_right([1,2,3,3,4], 3) => 4, bisect.bisect_right([1,2,3,3,4], 2.5) => 2
+
+- [2055. Plates Between Candles](): bisect_right - bisect_left
+```py
+class Solution:
+    def platesBetweenCandles(self, s: str, queries: List[List[int]]) -> List[int]:
+        candlePos = [i for i, c in enumerate(s) if c == '|']        
+        result = []
+        
+        for start, end in queries:
+            l = bisect.bisect_left(candlePos, start)
+            r = bisect.bisect(candlePos, end) - 1
+            
+            # candlePos[r] - candlePos[l] + 1 : length between two candles
+            # r - l + 1: number of candles
+            result.append(candlePos[r] - candlePos[l] - (r - l) if l < r else 0)
+            
+        return result
+
+```
+
+
+
+# 二分法的高级应用
 
 二分搜索的套路比较固定，如果遇到一个算法问题，能够确定 x, f(x), target 分别是什么，并写出单调函数 f 的代码。
 
