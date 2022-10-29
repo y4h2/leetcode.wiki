@@ -75,4 +75,18 @@ next greater/ smaller和subarray结合
             stack.append([nums[i], i])
             
         return prevLessEqual
+
+    def getNextGreaterPos(self, nums: List[int]) -> List[int]:
+        n = len(nums)
+        nextGreater = [0] * n
+        
+        stack = [[float('inf'), n]]
+        for i in reversed(range(n)):
+            while len(stack) > 0 and stack[-1][0] <= nums[i]:
+                stack.pop(-1)
+          
+            nextGreater[i] = stack[-1][1]
+            stack.append([nums[i], i])
+            
+        return nextGreater
 ```
