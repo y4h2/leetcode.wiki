@@ -80,3 +80,25 @@ return hi
 例题
 774. Minimize Max Distance to Gas Station
 mid表示加油站之间的最小距离， 原始加油站之间的最大距离为上限，0为下限，target是k。 每次根据mid，求至少需要多少新加油站才能达到mid.
+
+
+
+二分法的多种模板
+要检查最后是否收敛
+
+最后收敛一定是lo == hi
+检查是否有死循环，lo = 0, hi = 1带入，mid = 0
+第一个分支，hi = 0, lo == hi 结束，不会有死循环
+第二个分支，lo = 1, lo == hi 结束，不会有死循环
+```py
+lo, hi = 0, math.inf
+while lo < hi:
+    mid = lo + (hi - lo) // 2
+    if checkOk(mid):
+        hi = mid
+    else:
+        lo = mid + 1
+```
+
+
+
