@@ -90,3 +90,7 @@ next greater/ smaller和subarray结合
             
         return nextGreater
 ```
+
+
+单调栈+其他元素
+- [316. Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/)
