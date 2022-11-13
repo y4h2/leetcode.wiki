@@ -19,3 +19,8 @@ Resource:
   - [youtube channel](https://www.youtube.com/channel/UCML2DIicRwmEGnFbNKM-DaQ/videos) 
   - [bilibili](https://space.bilibili.com/206214)
   - [github](https://github.com/EndlessCheng)
+
+
+常识
+- subset: 2^n
+- subarray: n^2
