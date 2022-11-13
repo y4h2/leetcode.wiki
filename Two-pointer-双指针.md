@@ -10,6 +10,10 @@
 
 
 sliding windows
+使用滑动窗口的基本条件：1. 往subarray中添加元素（即移动j）和要求的结果是满足单调性的（可能相等）2. 移动i时，是能从subarray中分离结果的
+
+滑动窗口本质上是一个双端队列。
+
 - 保证不漏解
 
 - [904. Fruit Into Baskets]()
@@ -24,6 +28,8 @@ sliding windows
 - [209. Minimum Size Subarray Sum]()
 
 - [1004. Max Consecutive Ones III]()
+
+- [2401. Longest Nice Subarray](https://leetcode.com/problems/longest-nice-subarray/): 和模板略微不同，因为直接合并nums[j]会导致后面去掉nums[i]难以分离，所以先尝试分离nums[i], 再并入nums[j]. 这种方法更为通用
 
 
 模板
