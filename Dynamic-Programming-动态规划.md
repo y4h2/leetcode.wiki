@@ -1,3 +1,16 @@
+Kadane’s Algorithm
+求subarray最大连续和
+```py
+maxVal = -math.inf # 0 如果允许subarray长度为0
+dp = 0
+for num in nums:
+  dp = max(num, num+dp)
+  maxVal = max(dp, maxVal)
+```
+
+
+
+
 
 区间型：
 需要满足的基本条件： 互斥且连续
