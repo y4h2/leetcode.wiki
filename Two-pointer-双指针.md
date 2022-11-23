@@ -1,4 +1,12 @@
+双指针的核心在于满足单调性，因为单调性而总是向更好的方向发展，而可以忽略导致更坏的选择。
 
+
+
+相向双指针
+- [11. Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+
+
+同向双指针
 
 
 
