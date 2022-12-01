@@ -39,3 +39,10 @@ for i in range(n):
 return dp[(n-1, k-1)]
 
 ```
+
+
+
+## 状态压缩DP
+状态压缩的核心是根据二进制中1的个数来推导状态.
+- [2403. Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/)
+
