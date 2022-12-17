@@ -45,4 +45,4 @@ return dp[(n-1, k-1)]
 ## 状态压缩DP
 状态压缩的核心是根据二进制中1的个数来推导状态.
 - [2403. Minimum Time to Kill All Monsters](https://leetcode.com/problems/minimum-time-to-kill-all-monsters/)
-
+- [1066. Campus Bikes II](https://leetcode.com/problems/campus-bikes-ii/) 用mask表示被占用的状态
