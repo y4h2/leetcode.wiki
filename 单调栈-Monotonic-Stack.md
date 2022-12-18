@@ -101,6 +101,9 @@
         return nextGreater
 ```
 
+# the farest smaller/larger
+- [962. Maximum Width Ramp](https://leetcode.com/problems/maximum-width-ramp/)
+- [1124. Longest Well-Performing Interval](https://leetcode.com/problems/longest-well-performing-interval/)
 
 单调栈+其他元素
 - [316. Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/)
