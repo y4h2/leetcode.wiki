@@ -19,6 +19,7 @@ Resource:
   - [youtube channel](https://www.youtube.com/channel/UCML2DIicRwmEGnFbNKM-DaQ/videos) 
   - [bilibili](https://space.bilibili.com/206214)
   - [github](https://github.com/EndlessCheng)
+- [Leetcode cookbook](https://books.halfrost.com/leetcode/) 包含一些算法和数据结构
 
 
 常识
