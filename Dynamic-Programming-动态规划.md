@@ -40,6 +40,10 @@ return dp[(n-1, k-1)]
 
 ```
 
+## State Machine
+股票和打家劫舍问题
+
+
 
 
 ## 状态压缩DP
